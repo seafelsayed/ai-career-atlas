@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,8 +23,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run docs:build
-      - run: npx playwright install --with-deps chromium
-      - name: Compare both portfolio layouts in Chromium
+      - name: Compare both portfolio layouts in Chrome
         shell: bash
         run: |
           npm run docs:preview -- --host 127.0.0.1 --port 4173 > /tmp/portfolio-preview.log 2>&1 &

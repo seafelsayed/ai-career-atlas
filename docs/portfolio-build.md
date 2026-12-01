@@ -23,7 +23,7 @@ The public résumé is a text-based HTML draft adapted from Seaf's source résum
 
 ## Repository and setup
 
-The existing VitePress site builds static HTML. Run `npm ci` and `npm run docs:build` from the repository root. Run `npm run docs:preview` to see the site at the printed project URL. GitHub Actions builds the site, runs the same Chromium checks on both layouts, and deploys to the existing Pages site from `main`. The portfolio content lives in a shared component, so updates apply to both versions.
+The existing VitePress site builds static HTML. Run `npm ci` and `npm run docs:build` from the repository root. Run `npm run docs:preview` to see the site at the printed project URL. GitHub Actions builds the site, runs the same Chrome checks on both layouts, and deploys to the existing Pages site from `main`. The portfolio content lives in a shared component, so updates apply to both versions.
 
 ## Checks and comparison
 
@@ -34,7 +34,7 @@ The same primary task applies to both versions. Find both case studies, identify
 | S1 · Understand the portfolio | Both built pages show the same student introduction and internship goal. A classmate's interpretation is pending. |
 | S2 · Inspect work and contribution | Both layouts contain the same three project entries, links and contribution headings. The T-shirt storefront, group research, source repository and portfolio repository were checked separately. The group source shares the Brand Studio repository. |
 | S3 · Reach professional materials | The public GitHub handle opened and matched the supplied account. Both layouts point to the supplied LinkedIn URL. LinkedIn returned an access gate when checked signed out, so signed-out identity verification remains pending. The résumé is selectable HTML. |
-| S4 · Navigate on a phone or with a keyboard | The [deployment workflow](https://github.com/seafelsayed/ai-career-atlas/actions/workflows/deploy.yml) reports the same Chromium checks at 375px and 1280px for section order, overflow, Tab focus, project targets, internal routes and keyboard activation of the résumé. |
+| S4 · Navigate on a phone or with a keyboard | The [deployment workflow](https://github.com/seafelsayed/ai-career-atlas/actions/workflows/deploy.yml) reports the same Chrome checks at 375px and 1280px for section order, overflow, Tab focus, project targets, internal routes and keyboard activation of the résumé. |
 | S5 · Trace feedback | Portfolio issue #1 records earlier Plan feedback. There is no Build feedback or retry recorded as of December 1. |
 
 **Recommendation for Seaf to confirm** · Use Layout A for a reviewer whose primary task is finding project evidence. Its project index is the first section and the T-shirt and group case studies share the first row on desktop. In B the résumé and profiles come first, which helps a reader screening qualifications before opening the projects. Both layouts provide a direct résumé link in the header. The recommendation follows the plan's main task and the observed page structure. Peer timing, comprehension and preference are pending.

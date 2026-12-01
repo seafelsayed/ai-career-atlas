@@ -2,7 +2,7 @@ const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 const origin = process.argv[2] || 'http://127.0.0.1:4173/ai-career-atlas/';
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ channel: 'chrome' });
   try {
     const shared = [];
     for (const width of [375, 1280]) {
