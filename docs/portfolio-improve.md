@@ -25,7 +25,7 @@ The T-shirt checkout status was checked against the December 1 checkout record a
 
 ## Improve feedback reported by Seaf
 
-Seaf reports that Varnit Monga found the updated portfolio well organized and said no further edits were needed. The decision is to keep the current revision because this feedback raised no specific issue to fix. Seaf’s report did not include the individual walkthrough steps, any hesitation, or a before-and-after retry result.
+Seaf reports that Varnit Monga found the updated portfolio well organized and said no further edits were needed. The decision is to keep the current revision because this feedback raised no specific issue to fix. The individual walkthrough steps, any hesitation, and a before-and-after retry result are pending. [Improve feedback issue #3](https://github.com/seafelsayed/ai-career-atlas/issues/3).
 
 ## Walkthrough and retry request
 
