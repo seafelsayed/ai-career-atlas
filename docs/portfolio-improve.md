@@ -23,10 +23,14 @@ The group case study remains labeled **Build in progress**. Its current research
 
 The T-shirt checkout status was checked against the December 1 checkout record and its $56 order-history results. Group contributions were checked against the November group research record. [T-shirt checkout evidence](https://seafelsayed.github.io/is117-brand-studio/build.html) · [Group research evidence](https://seafelsayed.github.io/is117-brand-studio/research.html) Education and work dates on the public résumé were compared with the résumé draft available for this project. The full career reflection stays private in Canvas.
 
+## Improve feedback reported by Seaf
+
+Seaf reports that Varnit Monga found the updated portfolio well organized and said no further edits were needed. The decision is to keep the current revision because this feedback raised no specific issue to fix. Seaf’s report did not include the individual walkthrough steps, any hesitation, or a before-and-after retry result.
+
 ## Walkthrough and retry request
 
 Please open Layout A without coaching. Say what internship Seaf is targeting. Find the T-shirt and group case studies and point to one contribution in each. Open the résumé, GitHub and LinkedIn profiles, and all three project source links. Record your first click, where you hesitated, and what you could open. Repeat the same task after any feedback-driven change and report what went differently. Seaf and the reviewer should swap roles during the class exercise.
 
-**Pending:** delivery to a named reviewer, an observed walkthrough, a specific peer finding to address, and that reviewer’s retry. This revision comes from the technical and content audit. The existing general Build feedback did not identify a concrete obstacle. [Post a walkthrough observation in GitHub](https://github.com/seafelsayed/ai-career-atlas/issues/new?title=Portfolio%20Improve%20walkthrough) · [Existing Build feedback issue](https://github.com/seafelsayed/ai-career-atlas/issues/2).
+**Pending:** an observed task-by-task walkthrough, any specific peer finding to address, and a reviewer retry if feedback leads to another change. This revision comes from the technical and content audit. The existing general Build feedback did not identify a concrete obstacle. [Post a walkthrough observation in GitHub](https://github.com/seafelsayed/ai-career-atlas/issues/new?title=Portfolio%20Improve%20walkthrough) · [Existing Build feedback issue](https://github.com/seafelsayed/ai-career-atlas/issues/2).
 
 Codex compared the live project sources, implemented the shared case-study changes, and ran the technical checks. When a reviewer remains unavailable, the assignment asks Seaf to contact Professor Williams.
