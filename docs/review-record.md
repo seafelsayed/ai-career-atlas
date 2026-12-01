@@ -67,3 +67,7 @@ The earlier Research review status above is historical and is not overwritten by
 ## Portfolio Build
 
 [Build A/B review and verification](/portfolio-build#feedback-and-classmate-check) continues this record.
+
+## Portfolio Improve
+
+[Improve](/portfolio-improve) records the comparison against Build feedback, the navigation changes, and the pending walkthrough and retry.

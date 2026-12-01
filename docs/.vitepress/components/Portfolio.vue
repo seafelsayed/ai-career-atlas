@@ -7,23 +7,25 @@ const props = defineProps({ layout: { type: String, required: true } })
 const evidenceFirst = computed(() => props.layout === 'A')
 const projects = [
   {
-    id: 'tshirt', title: 'Common Canvas T-shirt storefront', status: 'Storefront published',
+    id: 'tshirt', title: 'Common Canvas T-shirt storefront', status: 'Checkout A/B published',
+    contribution: 'Seaf chose the easier-to-navigate brand preview, reviewed the keyboard and narrow-screen experience, and approved publication.',
     question: 'How can a plain white tee feel approachable to students who want an everyday basic?',
-    decision: 'The brand exercise compared modernist and postmodernist previews. Seaf picked preview B because he found it easier to navigate. He reviewed the keyboard and narrow-page experience and approved keeping and publishing the result.',
+    decision: 'The brand exercise compared modernist and postmodernist previews. For the December checkout build, Seaf chose the guided checkout layout with a separate review step.',
     ai: 'AI researched references, built the previews, logo, storefront and style guide, and helped run checks.',
-    checks: 'The project log records a missing-size message and a successful add with size M. The demo bag is published. Checkout and SQLite are planned.',
+    checks: 'Both checkout layouts rejected invalid entries and recovered the same $56 demo order after reload. The published build uses browser storage. The earlier SQLite scenario is deferred.',
     image: '/portfolio/white-shirt.svg', alt: 'White T-shirt illustration from the Common Canvas storefront',
     links: [
       ['Open T-shirt storefront', 'https://seafelsayed.github.io/is117-brand-studio/'],
       ['T-shirt repository', 'https://github.com/seafelsayed/is117-brand-studio'],
       ['Contribution and test log', 'https://github.com/seafelsayed/is117-brand-studio/blob/main/LEARNING.md'],
-      ['Checkout plan', 'https://seafelsayed.github.io/is117-brand-studio/plan.html']
+      ['Checkout A/B and test results', 'https://seafelsayed.github.io/is117-brand-studio/build.html']
     ]
   },
   {
     id: 'group', title: 'Common Canvas group business', status: 'Research published · Build in progress',
+    contribution: 'Seaf identified the teammate and authorized the proposed business concept. The published research record documents his role.',
     question: 'What would help a first-time buyer decide whether this basic tee fits their everyday needs?',
-    decision: 'The research compared an accessible everyday basic with a premium essentials position. The proposal favors accessible basics and clearer fit and product information. Seaf supplied the teammate identity and authorized the proposed business concept. The published team record documents those contributions.',
+    decision: 'The research compared an accessible everyday basic with a premium essentials position. The proposal favors accessible basics and clearer fit and product information.',
     ai: 'AI compared source material and drafted and implemented the research page. The named team is Seaf Elsayed and Varnit Monga.',
     checks: 'The current research page is public. Fit guidance, proof points and their user checks are proposed. The current group work uses the Brand Studio repository.',
     links: [
@@ -34,16 +36,18 @@ const projects = [
     ]
   },
   {
-    id: 'portfolio', title: 'AI Career Atlas and portfolio', status: 'A/B build ready · Peer review pending',
+    id: 'portfolio', title: 'AI Career Atlas and portfolio', status: 'Layout A selected · Improve review pending',
+    contribution: 'Seaf supplied his LinkedIn profile, reported earlier Plan and Build feedback, and selected Layout A.',
     question: 'Can an internship reviewer quickly find project evidence and reach professional materials?',
-    decision: 'The Portfolio Plan compares leading with case studies against leading with qualifications. Seaf supplied the LinkedIn destination and reported the earlier Plan review. The Build record links the checks for both layouts.',
+    decision: 'The Portfolio Plan compares leading with case studies against leading with qualifications. The Build record links the checks for both layouts.',
     ai: 'Codex traced the project records, drafted the case studies and public résumé, wrote and checked both layouts, and prepared the published record.',
     checks: 'The two versions share the same case studies and links. The Build record documents technical checks and tracks classmate feedback.',
     image: '/compass.svg', alt: 'Compass mark from the AI Career Atlas',
     links: [
       ['Portfolio repository', 'https://github.com/seafelsayed/ai-career-atlas'],
       ['Portfolio Plan', withBase('/portfolio-plan.html')],
-      ['Build A/B results', withBase('/portfolio-build.html')]
+      ['Build A/B results', withBase('/portfolio-build.html')],
+      ['Improve record', withBase('/portfolio-improve.html')]
     ]
   }
 ]
@@ -64,7 +68,8 @@ const projects = [
       <div class="pf-intro">
         <p class="pf-label">Business Information Systems · NJIT</p>
         <h1>Seaf Elsayed</h1>
-        <p>I’m seeking internships in information systems, business technology, data analysis or IT. These course projects show how I approach design decisions, document what changed, and check whether a site works as intended.</p>
+        <p class="pf-target"><strong>Target role:</strong> Information systems intern</p>
+        <p>I’m also interested in business technology, data analysis and IT internships. These course projects show how I approach design decisions, document what changed, and check whether a site works as intended.</p>
       </div>
       <div class="pf-sections">
         <template v-for="section in (evidenceFirst ? ['work', 'professional'] : ['professional', 'work'])" :key="section">
@@ -86,8 +91,10 @@ const projects = [
                 <div class="pf-card">
                   <p class="pf-status">{{ project.status }}</p>
                   <h3>{{ project.title }}</h3>
+                  <h4>Seaf’s contribution</h4>
+                  <p>{{ project.contribution }}</p>
+                  <h4>Project question and decision</h4>
                   <p>{{ project.question }}</p>
-                  <h4>Decision and Seaf’s contribution</h4>
                   <p>{{ project.decision }}</p>
                   <h4>AI assistance</h4>
                   <p>{{ project.ai }}</p>
