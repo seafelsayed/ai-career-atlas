@@ -23,6 +23,19 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run docs:build
+      - run: npx playwright install --with-deps chromium
+      - name: Compare both portfolio layouts in Chromium
+        shell: bash
+        run: |
+          npm run docs:preview -- --host 127.0.0.1 --port 4173 > /tmp/portfolio-preview.log 2>&1 &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          for attempt in {1..15}; do
+            if curl -fsS -o /dev/null http://127.0.0.1:4173/ai-career-atlas/portfolio-a.html; then break; fi
+            sleep 1
+          done
+          set -o pipefail
+          node checks/portfolio.cjs | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:

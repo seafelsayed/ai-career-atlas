@@ -1,0 +1,48 @@
+---
+title: Build A/B · IS117 Portfolio
+description: Both portfolio layouts, implementation, verification, and the classmate review request.
+---
+
+# Build A/B
+
+**Review 3 · IS117-007 · Seaf Elsayed · December 1, 2026**
+
+- [Layout A — evidence-first portfolio](/portfolio-a)
+- [Layout B — résumé-first portfolio](/portfolio-b)
+- [Public résumé draft](/resume) · [Portfolio Plan and user stories](/portfolio-plan) · [Portfolio repository](https://github.com/seafelsayed/ai-career-atlas) · [Build and Pages deployment runs](https://github.com/seafelsayed/ai-career-atlas/actions/workflows/deploy.yml)
+
+## What changed
+
+Both layouts introduce the same Business Information Systems student and give readers the same case studies, contribution notes, checks, résumé, profiles and source links. A puts a project index and a two-column case-study grid after the introduction. B gives the résumé and professional profiles the first section and presents the same projects as a vertical list. Both use a single column on a phone.
+
+The T-shirt storefront is published, with checkout and SQLite still planned. The Common Canvas group research is published, with proposed fit guidance, build work and testing still open. The group and T-shirt case studies share the Brand Studio repository. The group source link points directly to its research page in that repository.
+
+Seaf's recorded T-shirt contributions include choosing the easier-to-navigate preview, describing a visitor benefit, reviewing narrow-view and keyboard behavior, and approving publication. For the group record, he supplied the teammate identity and authorized the proposed business concept. For the portfolio, he supplied the LinkedIn destination and reported earlier Plan feedback. Codex reviewed the available records, drafted the case studies and résumé page, implemented both layouts and set up the checks. [T-shirt decision and contribution log](https://github.com/seafelsayed/is117-brand-studio/blob/main/LEARNING.md) · [Group contribution record](https://seafelsayed.github.io/is117-brand-studio/research.html) · [Portfolio Plan feedback](https://github.com/seafelsayed/ai-career-atlas/issues/1).
+
+The public résumé is a text-based HTML draft adapted from Seaf's source résumé with personal contact details omitted. LinkedIn serves as the professional contact link.
+
+## Repository and setup
+
+The existing VitePress site builds static HTML. Run `npm ci` and `npm run docs:build` from the repository root. Run `npm run docs:preview` to see the site at the printed project URL. GitHub Actions builds the site, runs the same Chromium checks on both layouts, and deploys to the existing Pages site from `main`. The portfolio content lives in a shared component, so updates apply to both versions.
+
+## Checks and comparison
+
+The same primary task applies to both versions. Find both case studies, identify Seaf's contribution in each, open the résumé, and reach the profile and code destinations.
+
+| Plan story | Build check and observed status |
+| --- | --- |
+| S1 · Understand the portfolio | Both built pages show the same student introduction and internship goal. A classmate's interpretation is pending. |
+| S2 · Inspect work and contribution | Both layouts contain the same three project entries, links and contribution headings. The T-shirt storefront, group research, source repository and portfolio repository were checked separately. The group source shares the Brand Studio repository. |
+| S3 · Reach professional materials | The public GitHub handle opened and matched the supplied account. Both layouts point to the supplied LinkedIn URL. LinkedIn returned an access gate when checked signed out, so signed-out identity verification remains pending. The résumé is selectable HTML. |
+| S4 · Navigate on a phone or with a keyboard | The [deployment workflow](https://github.com/seafelsayed/ai-career-atlas/actions/workflows/deploy.yml) reports the same Chromium checks at 375px and 1280px for section order, overflow, Tab focus, project targets, internal routes and keyboard activation of the résumé. |
+| S5 · Trace feedback | Portfolio issue #1 records earlier Plan feedback. There is no Build feedback or retry recorded as of December 1. |
+
+**Recommendation for Seaf to confirm** · Use Layout A for a reviewer whose primary task is finding project evidence. Its project index is the first section and the T-shirt and group case studies share the first row on desktop. In B the résumé and profiles come first, which helps a reader screening qualifications before opening the projects. Both layouts provide a direct résumé link in the header. The recommendation follows the plan's main task and the observed page structure. Peer timing, comprehension and preference are pending.
+
+## Feedback and classmate check
+
+[Portfolio issue #1](https://github.com/seafelsayed/ai-career-atlas/issues/1) is an owner-reported record of Varnit Monga's Plan feedback. The issue had no comments when checked on December 1. It reports that no Plan changes were requested. The Build carries forward both approaches and links the issue in the build commit. The issue remains open for Varnit to confirm or elaborate. This corresponds to the existing Plan record and does not establish a Build test or retry.
+
+**Review request · Published December 1. Named delivery and response pending.** Please open both versions, starting with a different layout if someone else tests as well. Without coaching, find the T-shirt and group projects, point out one specific part Seaf contributed to each, then open the résumé, LinkedIn, GitHub and project code links. Repeat the same tasks in the other layout. Record where you hesitated, any destination you could not open, and which layout you would choose and why. [File Build feedback in GitHub](https://github.com/seafelsayed/ai-career-atlas/issues/new?title=Portfolio%20Build%20A%2FB%20review).
+
+**Pending** · Classmate walkthrough and reviewer-authored feedback, Seaf's final layout choice, and any follow-up changes and reviewer retry. For incoming feedback, record the reason for implementing, investigating, deferring or declining it. Link any change to the issue and ask the reviewer to retry before closing. If a reviewer is still unavailable, contact Professor Williams.

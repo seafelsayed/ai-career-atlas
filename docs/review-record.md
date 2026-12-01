@@ -63,3 +63,7 @@ No reviewer identity, comment, issue number, verification output, or retry shoul
 - **GitHub feedback issue:** not supplied. This public record preserves the reported feedback; it does not substitute a fabricated peer-authored issue or certify attendance.
 
 The earlier Research review status above is historical and is not overwritten by this Portfolio Plan feedback. Remaining professional destinations and future Build checks are listed in PLAN-001.
+
+## Portfolio Build
+
+[Build A/B review and verification](/portfolio-build#feedback-and-classmate-check) continues this record.

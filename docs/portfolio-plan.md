@@ -2,7 +2,7 @@
 
 **PLAN-001 · Prepared November 16, 2026 · IS117-007 · Due November 17, 2026, 8:30 a.m. Eastern.**
 
-This continues the [career research record](/career-research) in Seaf Elsayed's existing [individual repository](https://github.com/seafelsayed/ai-career-atlas). It is an AI-assisted proposed plan, not a finished personal portfolio. Seaf reports that Varnit Monga reviewed this Portfolio Plan and recommended no changes; [review details and limits](/review-record#portfolio-peer-review-—-reported-by-seaf) are recorded separately. The current deployed site is the AI Career Atlas; the planned portfolio landing page has not been built. No second Research submission is proposed.
+This continues the [career research record](/career-research) in Seaf Elsayed's existing [individual repository](https://github.com/seafelsayed/ai-career-atlas). It is an AI-assisted proposed plan, not a finished personal portfolio. Seaf reports that Varnit Monga reviewed this Portfolio Plan and recommended no changes; [review details and limits](/review-record#portfolio-peer-review-—-reported-by-seaf) are recorded separately. At the Plan checkpoint, the deployed site was the AI Career Atlas. The [Build record](/portfolio-build) tracks the later portfolio work. No second Research submission is proposed.
 
 ## Reader, goal, and evidence carried forward
 
@@ -105,3 +105,7 @@ Use small authentic screenshots of the existing projects with descriptive altern
 **Next steps:** Seaf reviews the proposed audience/approach and confirms the group repository and approved résumé/contact version; record any detailed follow-up from Varnit in this repository's issues and perform the planned A/B and S2/S3 checks during Build. His reported general no-change recommendation is recorded in the review record. Portfolio feedback from Common Canvas is not automatically feedback on this plan.
 
 **AI assistance:** Codex inspected the existing career findings, course portfolio checklist, repository and supplied résumé; drafted the approaches, stories and acceptance checks; and prepared the documentation integration. The résumé is user-supplied evidence, not independently verified employment history. No student reasoning, source-review participation, peer comment or usability result is fabricated. The original PDF and private career reflection are not committed.
+
+## Build checkpoint
+
+[Build A/B](/portfolio-build) records the implementation, checks, and pending review.
