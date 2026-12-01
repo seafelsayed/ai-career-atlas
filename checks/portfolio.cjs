@@ -38,11 +38,11 @@ const origin = process.argv[2] || 'http://127.0.0.1:4173/ai-career-atlas/';
         const y = await page.locator('.pf-sections > section').evaluateAll(nodes => nodes.map(n => Math.round(n.getBoundingClientRect().top)));
         await page.keyboard.press('Tab');
         await page.keyboard.press('Enter');
-        assert.ok(page.url().endsWith('#main'));
+        await page.waitForURL(url => url.hash === '#main');
         for (const [label, id] of [['Common Canvas T-shirt storefront', 'tshirt'], ['Common Canvas group business', 'group']]) {
           await page.getByRole('link', {name: label, exact: true}).focus();
           await page.keyboard.press('Enter');
-          assert.ok(page.url().endsWith('#' + id));
+          await page.waitForURL(url => url.hash === '#' + id);
           await page.locator('#' + id).getByRole('heading', {name: 'Decision and Seaf’s contribution'}).waitFor();
         }
         await page.getByRole('link',{name:'Read résumé draft',exact:true}).focus();

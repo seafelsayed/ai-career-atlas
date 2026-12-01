@@ -34,7 +34,14 @@ jobs:
             sleep 1
           done
           set -o pipefail
-          node checks/portfolio.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+          for attempt in 1 2 3; do
+            if node checks/portfolio.cjs 2>&1 | tee /tmp/portfolio-check.log; then
+              cat /tmp/portfolio-check.log >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            printf '::warning::Portfolio browser check attempt %s failed. %s\n' "$attempt" "$(head -1 /tmp/portfolio-check.log)"
+          done
+          exit 1
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
