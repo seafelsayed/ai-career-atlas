@@ -13,7 +13,7 @@ description: Layout choice, case-study changes, link and accuracy checks, and pe
 
 Seaf reports that Varnit Monga found the Build organized and recommended no further edits. [GitHub issue #2](https://github.com/seafelsayed/ai-career-atlas/issues/2) records that feedback from Seaf’s account. The issue has no classmate walkthrough observations, and it remains open. The decision on the general feedback was to keep Layout A, which Seaf already selected, and investigate findability directly.
 
-The audit found that the target role was spread across a list of interests and personal contributions appeared inside decision paragraphs. The T-shirt case study also still described checkout as planned after its publication. The change adds an explicit **Information systems intern** target based on the existing plan and résumé, puts **Seaf’s contribution** before decision and AI details in each case study, and links the published T-shirt checkout evidence. Both layouts share the content. Layout A still leads with projects.
+The audit found that the target role was spread across a list of interests and personal contributions appeared inside decision paragraphs. The T-shirt case study also still described checkout as planned after its publication. The change adds an explicit **Information systems intern** target based on the existing plan and résumé, puts **Seaf’s contribution** before decision and AI details in each case study, and links the published T-shirt checkout evidence. Both layouts share the content. Layout A still leads with projects. [Implementation commit](https://github.com/seafelsayed/ai-career-atlas/commit/011aa4697cd655e085d125052aba7c179c61f678).
 
 ## Check of the change
 
