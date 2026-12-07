@@ -24,6 +24,8 @@ jobs:
       - run: npm ci
       - run: npm run docs:build
       - name: Compare both portfolio layouts in Chrome
+        env:
+          PORTFOLIO_SCREENSHOT_DIR: docs/.vitepress/dist
         shell: bash
         run: |
           npm run docs:preview -- --host 127.0.0.1 --port 4173 > /tmp/portfolio-preview.log 2>&1 &

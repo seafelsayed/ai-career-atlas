@@ -1,5 +1,6 @@
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
+const path = require('node:path');
 const origin = process.argv[2] || 'http://127.0.0.1:4173/ai-career-atlas/';
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
@@ -11,11 +12,14 @@ const origin = process.argv[2] || 'http://127.0.0.1:4173/ai-career-atlas/';
         const start = new URL('portfolio-' + layout + '.html', origin).href;
         assert.equal((await page.goto(start)).status(), 200);
         await page.locator('.pf-main').waitFor();
+        if (layout === 'a' && width === 1280 && process.env.PORTFOLIO_SCREENSHOT_DIR) {
+          await page.screenshot({ path: path.join(process.env.PORTFOLIO_SCREENSHOT_DIR, 'portfolio-demo.png'), animations: 'disabled' });
+        }
         assert.equal(await page.locator('.pf-main h1').innerText(), 'Seaf Elsayed');
         assert.equal(await page.locator('.pf-project').count(), 3);
         assert.equal(await page.locator('.pf-target').innerText(), 'Target role: Information systems intern');
         assert.equal(await page.locator('.pf-card > h4:first-of-type').filter({hasText:'Seaf’s contribution'}).count(), 3);
-        assert.match(await page.locator('#group .pf-status').innerText(), /Build in progress/);
+        assert.match(await page.locator('#group .pf-status').innerText(), /Group work in progress/);
         assert.match(await page.locator('#tshirt .pf-status').innerText(), /Checkout A\/B published/);
         assert.equal(await page.locator('.pf-sections > section').first().getAttribute('class'), layout === 'a' ? 'pf-work' : 'pf-professional');
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);

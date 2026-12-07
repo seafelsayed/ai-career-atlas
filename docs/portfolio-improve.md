@@ -19,7 +19,7 @@ The audit found that the target role was spread across a list of interests and p
 
 On December 1 the link audit resolved the internal pages and anchors and returned HTTP 200 for the public GitHub destinations, both current Common Canvas pages and the T-shirt checkout record. The Chrome workflow compares A and B at 375px and 1280px. It checks the target-role label, contribution headings, project status, section order, keyboard focus and activation, résumé access, internal routes and matching project destinations. [Check and publication runs](https://github.com/seafelsayed/ai-career-atlas/actions/workflows/deploy.yml)
 
-The group case study remains labeled **Build in progress**. Its current research and source links remain in place for the next update. Common Canvas group work uses the same repository as the individual T-shirt storefront, and the group card links directly to the group research source. The LinkedIn address is the one supplied by Seaf. A signed-out request encountered LinkedIn’s access gate.
+The group case study is now labeled **Demo published · Group work in progress**. The same case-study link now includes the planner, Build checks and Improve evidence. Common Canvas group work uses the same repository as the individual T-shirt storefront, and the group card links directly to the group research source. The LinkedIn address is the one supplied by Seaf. A signed-out request encountered LinkedIn’s access gate.
 
 The T-shirt checkout status was checked against the December 1 checkout record and its $56 order-history results. Group contributions were checked against the November group research record. [T-shirt checkout evidence](https://seafelsayed.github.io/is117-brand-studio/build.html) · [Group research evidence](https://seafelsayed.github.io/is117-brand-studio/research.html) Education and work dates on the public résumé were compared with the résumé draft available for this project. The full career reflection stays private in Canvas.
 
@@ -34,3 +34,5 @@ Please open Layout A without coaching. Say what internship Seaf is targeting. Fi
 **Pending:** an observed task-by-task walkthrough, any specific peer finding to address, and a reviewer retry if feedback leads to another change. This revision comes from the technical and content audit. The existing general Build feedback did not identify a concrete obstacle. [Post a walkthrough observation in GitHub](https://github.com/seafelsayed/ai-career-atlas/issues/new?title=Portfolio%20Improve%20walkthrough) · [Existing Build feedback issue](https://github.com/seafelsayed/ai-career-atlas/issues/2).
 
 Codex compared the live project sources, implemented the shared case-study changes, and ran the technical checks. When a reviewer remains unavailable, the assignment asks Seaf to contact Professor Williams.
+
+[Final portfolio project article](/portfolio-final) continues this record.

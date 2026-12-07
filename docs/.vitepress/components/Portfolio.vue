@@ -22,16 +22,19 @@ const projects = [
     ]
   },
   {
-    id: 'group', title: 'Common Canvas group business', status: 'Research published · Build in progress',
-    contribution: 'Seaf identified the teammate and authorized the proposed business concept. The published research record documents his role.',
-    question: 'What would help a first-time buyer decide whether this basic tee fits their everyday needs?',
-    decision: 'The research compared an accessible everyday basic with a premium essentials position. The proposal favors accessible basics and clearer fit and product information.',
-    ai: 'AI compared source material and drafted and implemented the research page. The named team is Seaf Elsayed and Varnit Monga.',
-    checks: 'The current research page is public. Fit guidance, proof points and their user checks are proposed. The current group work uses the Brand Studio repository.',
+    id: 'group', title: 'Common Canvas group business', status: 'Demo published · Group work in progress',
+    contribution: 'Seaf owned the guided-layout assignment, chose its direction, coordinated the team, and cross-checked the one-page estimate and save/reload flow.',
+    question: 'Can a student make an outfit plan quickly and find the same choices after reloading?',
+    decision: 'The team chose guided review for launch. An outside-team reviewer hesitated at Save in the one-page layout, so the team added a shortcut to its summary.',
+    ai: 'Codex helped implement both flows, produce the styling previews, and run automated checks. Varnit suggested the visuals and cross-checked the guided flow’s missing-size error.',
+    checks: 'Both layouts restored the original reference and $56 estimate in browser tests. Seaf reported that the same reviewer found Save more easily in B and still recovered the same reference and total after refresh. The planner is a classroom demo and group work remains in progress.',
     links: [
+      ['Try the group outfit planner', 'https://seafelsayed.github.io/is117-brand-studio/group-planner.html?layout=a'],
+      ['Group Build A/B', 'https://seafelsayed.github.io/is117-brand-studio/group-build.html'],
+      ['Group Improve and reviewer retry', 'https://seafelsayed.github.io/is117-brand-studio/group-improve.html'],
       ['Open current group research', 'https://seafelsayed.github.io/is117-brand-studio/research.html'],
       ['Group project repository (shared with T-shirt)', 'https://github.com/seafelsayed/is117-brand-studio'],
-      ['Group code and research source', 'https://github.com/seafelsayed/is117-brand-studio/blob/main/public/research.html'],
+      ['Group code and research source', 'https://github.com/seafelsayed/is117-brand-studio/blob/main/public/group-planner.js'],
       ['Group project issue #6', 'https://github.com/seafelsayed/is117-brand-studio/issues/6']
     ]
   },
@@ -47,7 +50,8 @@ const projects = [
       ['Portfolio repository', 'https://github.com/seafelsayed/ai-career-atlas'],
       ['Portfolio Plan', withBase('/portfolio-plan.html')],
       ['Build A/B results', withBase('/portfolio-build.html')],
-      ['Improve record', withBase('/portfolio-improve.html')]
+      ['Improve record', withBase('/portfolio-improve.html')],
+      ['Final portfolio project article', withBase('/portfolio-final.html')]
     ]
   }
 ]
@@ -61,6 +65,7 @@ const projects = [
       <nav aria-label="Portfolio navigation">
         <a href="#work">Projects</a><a :href="withBase('/resume.html')">Résumé</a>
         <a :href="withBase('/portfolio-build.html')">Build A/B</a>
+        <a :href="withBase('/portfolio-final.html')">Final article</a>
         <a :href="withBase(evidenceFirst ? '/portfolio-b.html' : '/portfolio-a.html')">Layout {{ evidenceFirst ? 'B' : 'A' }}</a>
       </nav>
     </header>
