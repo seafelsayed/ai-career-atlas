@@ -18,7 +18,8 @@ const projects = [
       ['Open T-shirt storefront', 'https://seafelsayed.github.io/is117-brand-studio/'],
       ['T-shirt repository', 'https://github.com/seafelsayed/is117-brand-studio'],
       ['Contribution and test log', 'https://github.com/seafelsayed/is117-brand-studio/blob/main/LEARNING.md'],
-      ['Checkout A/B and test results', 'https://seafelsayed.github.io/is117-brand-studio/build.html']
+      ['Checkout A/B and test results', 'https://seafelsayed.github.io/is117-brand-studio/build.html'],
+      ['T-shirt final project article', withBase('/tshirt-final.html')]
     ]
   },
   {
