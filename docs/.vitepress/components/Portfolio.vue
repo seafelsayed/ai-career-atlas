@@ -31,6 +31,7 @@ const projects = [
     checks: 'Both layouts restored the original reference and $56 estimate in browser tests. Seaf reported that the same reviewer found Save more easily in B and still recovered the same reference and total after refresh. The planner is a classroom demo and group work remains in progress.',
     links: [
       ['Try the group outfit planner', 'https://seafelsayed.github.io/is117-brand-studio/group-planner.html?layout=a'],
+      ['Group Business final article', withBase('/group-final.html')],
       ['Group Build A/B', 'https://seafelsayed.github.io/is117-brand-studio/group-build.html'],
       ['Group Improve and reviewer retry', 'https://seafelsayed.github.io/is117-brand-studio/group-improve.html'],
       ['Open current group research', 'https://seafelsayed.github.io/is117-brand-studio/research.html'],
